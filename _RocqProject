@@ -1,0 +1,7 @@
+-Q theories SortingExample
+theories/SortSpec.v
+theories/Utils.v
+theories/MergeSort.v
+theories/MergeSortCorrect.v
+theories/QuickSort.v
+theories/QuickSortCorrect.v
